@@ -37,5 +37,10 @@
       "target": "src/utils/portalContainer.ts"
     }
   ],
+  "meta": {
+    "exports": [
+      "FloatingLabelFieldset"
+    ]
+  },
   "type": "registry:component"
 }

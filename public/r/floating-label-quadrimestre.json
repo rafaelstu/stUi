@@ -51,5 +51,10 @@
       "target": "src/utils/portalContainer.ts"
     }
   ],
+  "meta": {
+    "exports": [
+      "FloatingLabelQuadrimestre"
+    ]
+  },
   "type": "registry:component"
 }

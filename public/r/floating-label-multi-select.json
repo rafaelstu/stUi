@@ -58,5 +58,10 @@
       "target": "src/utils/portalContainer.ts"
     }
   ],
+  "meta": {
+    "exports": [
+      "FloatingLabelMultiSelect"
+    ]
+  },
   "type": "registry:component"
 }

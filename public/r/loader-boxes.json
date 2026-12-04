@@ -18,5 +18,10 @@
       "type": "registry:component"
     }
   ],
+  "meta": {
+    "exports": [
+      "StLoaderBoxes"
+    ]
+  },
   "type": "registry:component"
 }

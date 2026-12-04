@@ -45,5 +45,10 @@
       "type": "registry:hook"
     }
   ],
+  "meta": {
+    "exports": [
+      "StNavGroup"
+    ]
+  },
   "type": "registry:component"
 }

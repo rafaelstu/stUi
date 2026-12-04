@@ -64,5 +64,12 @@
       "target": "src/utils/portalContainer.ts"
     }
   ],
+  "meta": {
+    "exports": [
+      "CarrosselTempo",
+      "DATETIME_FORMAT",
+      "FloatingLabelDateTimePicker"
+    ]
+  },
   "type": "registry:component"
 }

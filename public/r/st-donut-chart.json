@@ -42,5 +42,10 @@
       "target": "src/utils/colorInterpolation.ts"
     }
   ],
+  "meta": {
+    "exports": [
+      "StDonutChart"
+    ]
+  },
   "type": "registry:component"
 }

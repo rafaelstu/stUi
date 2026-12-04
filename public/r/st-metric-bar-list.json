@@ -18,5 +18,11 @@
       "type": "registry:hook"
     }
   ],
+  "meta": {
+    "exports": [
+      "StMetricBarList",
+      "metricBarValueText"
+    ]
+  },
   "type": "registry:component"
 }

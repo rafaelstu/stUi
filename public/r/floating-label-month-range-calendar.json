@@ -62,5 +62,10 @@
       "target": "src/utils/portalContainer.ts"
     }
   ],
+  "meta": {
+    "exports": [
+      "FloatingLabelMonthRangeCalendar"
+    ]
+  },
   "type": "registry:component"
 }

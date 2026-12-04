@@ -42,5 +42,10 @@
       "target": "src/utils/chartTooltip.ts"
     }
   ],
+  "meta": {
+    "exports": [
+      "StLineChart"
+    ]
+  },
   "type": "registry:component"
 }

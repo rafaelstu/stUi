@@ -102,5 +102,19 @@
       "type": "registry:component"
     }
   ],
+  "meta": {
+    "exports": [
+      "StTable",
+      "createStColumnHelper",
+      "filterFn_includesText",
+      "getPageItems",
+      "normalizeStTableText",
+      "stTableFeatures",
+      "useStCellContext",
+      "useStHeaderContext",
+      "useStTable",
+      "useStTableContext"
+    ]
+  },
   "type": "registry:component"
 }

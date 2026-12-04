@@ -69,5 +69,10 @@
       "target": "src/utils/portalContainer.ts"
     }
   ],
+  "meta": {
+    "exports": [
+      "FloatingLabelCalendar"
+    ]
+  },
   "type": "registry:component"
 }

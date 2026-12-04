@@ -15,5 +15,10 @@
       "type": "registry:component"
     }
   ],
+  "meta": {
+    "exports": [
+      "StTitleSkeleton"
+    ]
+  },
   "type": "registry:component"
 }

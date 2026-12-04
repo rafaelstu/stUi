@@ -14,5 +14,10 @@
       "type": "registry:component"
     }
   ],
+  "meta": {
+    "exports": [
+      "StLazyIconRenderer"
+    ]
+  },
   "type": "registry:component"
 }

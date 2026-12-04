@@ -61,5 +61,10 @@
       "target": "src/utils/portalContainer.ts"
     }
   ],
+  "meta": {
+    "exports": [
+      "FloatingLabelInputPrefixed"
+    ]
+  },
   "type": "registry:component"
 }

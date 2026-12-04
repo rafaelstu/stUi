@@ -50,5 +50,10 @@
       "type": "registry:hook"
     }
   ],
+  "meta": {
+    "exports": [
+      "StSidebar"
+    ]
+  },
   "type": "registry:component"
 }

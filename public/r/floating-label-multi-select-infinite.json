@@ -63,5 +63,10 @@
       "target": "src/utils/portalContainer.ts"
     }
   ],
+  "meta": {
+    "exports": [
+      "FloatingLabelMultiSelectInfinite"
+    ]
+  },
   "type": "registry:component"
 }

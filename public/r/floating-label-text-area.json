@@ -43,5 +43,10 @@
       "target": "src/utils/portalContainer.ts"
     }
   ],
+  "meta": {
+    "exports": [
+      "FloatingLabelTextarea"
+    ]
+  },
   "type": "registry:component"
 }

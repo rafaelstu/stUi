@@ -19,5 +19,10 @@
       "type": "registry:component"
     }
   ],
+  "meta": {
+    "exports": [
+      "StChartFrame"
+    ]
+  },
   "type": "registry:component"
 }

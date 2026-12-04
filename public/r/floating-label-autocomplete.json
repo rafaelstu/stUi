@@ -55,5 +55,10 @@
       "target": "src/utils/portalContainer.ts"
     }
   ],
+  "meta": {
+    "exports": [
+      "FloatingLabelAutocomplete"
+    ]
+  },
   "type": "registry:component"
 }

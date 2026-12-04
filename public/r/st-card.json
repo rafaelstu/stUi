@@ -16,5 +16,10 @@
       "type": "registry:component"
     }
   ],
+  "meta": {
+    "exports": [
+      "StCard"
+    ]
+  },
   "type": "registry:component"
 }

@@ -20,5 +20,10 @@
       "type": "registry:hook"
     }
   ],
+  "meta": {
+    "exports": [
+      "StBarListCard"
+    ]
+  },
   "type": "registry:component"
 }

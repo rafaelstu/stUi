@@ -48,5 +48,10 @@
       "target": "src/utils/colorInterpolation.ts"
     }
   ],
+  "meta": {
+    "exports": [
+      "StBarChart"
+    ]
+  },
   "type": "registry:component"
 }

@@ -35,6 +35,20 @@ function collect(entry) {
   return { files, npm, ui };
 }
 
+// Nomes (valores, não tipos) exportados pelo arquivo, seguindo `export * from "./x"`.
+function exportsOf(file) {
+  const src = fs.readFileSync(file, "utf8");
+  const names = [...src.matchAll(/^export\s+(?:async\s+)?(?:const|let|function\*?|class)\s+(\w+)/gm)].map((m) => m[1]);
+  for (const [, list] of src.matchAll(/^export\s+\{([^}]*)\}/gm)) {
+    for (const part of list.split(",")) {
+      const p = part.trim();
+      if (p && !p.startsWith("type ")) names.push(p.split(/\s+as\s+/).pop());
+    }
+  }
+  for (const [, spec] of src.matchAll(/^export\s+\*\s+from\s+["'](\.[^"']+)["']/gm)) names.push(...exportsOf(resolve(file, spec)));
+  return names;
+}
+
 const typeOf = (f) =>
   f.includes("/components/ui/") ? { type: "registry:ui" }
   : f.startsWith("src/components/") ? { type: "registry:component" }
@@ -42,7 +56,7 @@ const typeOf = (f) =>
   // shortcut: destino fixo em src/, assume projeto com @/* -> src/*; trocar se precisar suportar projeto sem src/.
   : { type: "registry:file", target: f };
 
-const entries = [...fs.readFileSync("src/index.ts", "utf8").matchAll(/from\s+"\.\/(components\/[^"]+)"/g)]
+const entries = [...fs.readFileSync("src/index.ts", "utf8").matchAll(/from\s+"\.\/((?:components|layouts)\/[^"]+)"/g)]
   .map((m) => resolve("src/index.ts", "./" + m[1]))
   .filter((f) => !f.includes("/components/ui/"));
 // Auxiliares (*-options, *.styles, a11y, busca) vão dentro do item que os usa, não viram item próprio.
@@ -60,6 +74,8 @@ const items = roots.map((entry) => {
     dependencies: [...npm].sort(),
     registryDependencies: [...ui].sort(),
     files: [...files].sort().map((p) => ({ path: p, ...typeOf(p) })),
+    // Usado pelo app de demos para mostrar o comando de instalação na página certa.
+    meta: { exports: [...new Set(exportsOf(entry))].sort() },
   };
 });
 

@@ -48,5 +48,12 @@
       "target": "src/utils/portalContainer.ts"
     }
   ],
+  "meta": {
+    "exports": [
+      "FloatingInput",
+      "FloatingLabel",
+      "FloatingLabelInput"
+    ]
+  },
   "type": "registry:component"
 }

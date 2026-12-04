@@ -1,5 +1,5 @@
 import type { ReactNode, Ref } from "react";
-import { cn } from "@/lib/utils";
+import { cn } from "cn";
 
 export interface StPageLayoutProps {
   /** Conteúdo do topo (ex: título + filtros). Não renderiza nada se ausente. */

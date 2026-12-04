@@ -43,5 +43,12 @@
       "target": "src/utils/portalContainer.ts"
     }
   ],
+  "meta": {
+    "exports": [
+      "FloatingLabelFileDropzone",
+      "fileMatchesAccept",
+      "formatFileSize"
+    ]
+  },
   "type": "registry:component"
 }

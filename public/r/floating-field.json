@@ -32,5 +32,16 @@
       "target": "src/utils/portalContainer.ts"
     }
   ],
+  "meta": {
+    "exports": [
+      "FloatingField",
+      "FloatingFieldMessages",
+      "FloatingFieldWithMessages",
+      "FloatingLabel",
+      "floatingFieldActionAttr",
+      "jumpFocusPastField",
+      "useFloatingFieldA11y"
+    ]
+  },
   "type": "registry:component"
 }

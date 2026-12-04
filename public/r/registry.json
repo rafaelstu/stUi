@@ -1,7 +1,7 @@
 {
   "$schema": "https://ui.shadcn.com/schema/registry.json",
   "name": "stui",
-  "homepage": "https://rafaelstu.github.io/stUi",
+  "homepage": "https://example.com",
   "items": [
     {
       "name": "st-title",
@@ -16,7 +16,12 @@
           "path": "src/components/st-title.tsx",
           "type": "registry:component"
         }
-      ]
+      ],
+      "meta": {
+        "exports": [
+          "StTitle"
+        ]
+      }
     },
     {
       "name": "st-title-skeleton",
@@ -33,7 +38,12 @@
           "path": "src/components/st-title-skeleton.tsx",
           "type": "registry:component"
         }
-      ]
+      ],
+      "meta": {
+        "exports": [
+          "StTitleSkeleton"
+        ]
+      }
     },
     {
       "name": "st-card",
@@ -51,7 +61,12 @@
           "path": "src/components/st-card.tsx",
           "type": "registry:component"
         }
-      ]
+      ],
+      "meta": {
+        "exports": [
+          "StCard"
+        ]
+      }
     },
     {
       "name": "st-bar-list-card",
@@ -72,7 +87,12 @@
           "path": "src/hooks/use-is-scrollable.ts",
           "type": "registry:hook"
         }
-      ]
+      ],
+      "meta": {
+        "exports": [
+          "StBarListCard"
+        ]
+      }
     },
     {
       "name": "st-metric-bar-list",
@@ -91,7 +111,13 @@
           "path": "src/hooks/use-is-scrollable.ts",
           "type": "registry:hook"
         }
-      ]
+      ],
+      "meta": {
+        "exports": [
+          "StMetricBarList",
+          "metricBarValueText"
+        ]
+      }
     },
     {
       "name": "st-indicator-card",
@@ -116,7 +142,13 @@
           "path": "src/components/st-indicator-card.tsx",
           "type": "registry:component"
         }
-      ]
+      ],
+      "meta": {
+        "exports": [
+          "StIndicatorCard",
+          "indicatorTrendTone"
+        ]
+      }
     },
     {
       "name": "st-event-calendar",
@@ -159,7 +191,12 @@
           "type": "registry:file",
           "target": "src/utils/portalContainer.ts"
         }
-      ]
+      ],
+      "meta": {
+        "exports": [
+          "StEventCalendar"
+        ]
+      }
     },
     {
       "name": "st-kanban",
@@ -186,7 +223,12 @@
           "type": "registry:file",
           "target": "src/utils/kanbanBoard.ts"
         }
-      ]
+      ],
+      "meta": {
+        "exports": [
+          "StKanban"
+        ]
+      }
     },
     {
       "name": "st-chart-skeleton",
@@ -204,7 +246,12 @@
           "path": "src/components/st-chart-skeleton.tsx",
           "type": "registry:component"
         }
-      ]
+      ],
+      "meta": {
+        "exports": [
+          "StChartSkeleton"
+        ]
+      }
     },
     {
       "name": "loader-squares",
@@ -223,7 +270,12 @@
           "path": "src/components/loaders/loader-squares/loader-squares.tsx",
           "type": "registry:component"
         }
-      ]
+      ],
+      "meta": {
+        "exports": [
+          "StLoaderSquares"
+        ]
+      }
     },
     {
       "name": "loader-boxes",
@@ -242,7 +294,12 @@
           "path": "src/components/loaders/loader-boxes/loader-boxes.tsx",
           "type": "registry:component"
         }
-      ]
+      ],
+      "meta": {
+        "exports": [
+          "StLoaderBoxes"
+        ]
+      }
     },
     {
       "name": "floating-field",
@@ -273,7 +330,18 @@
           "type": "registry:file",
           "target": "src/utils/portalContainer.ts"
         }
-      ]
+      ],
+      "meta": {
+        "exports": [
+          "FloatingField",
+          "FloatingFieldMessages",
+          "FloatingFieldWithMessages",
+          "FloatingLabel",
+          "floatingFieldActionAttr",
+          "jumpFocusPastField",
+          "useFloatingFieldA11y"
+        ]
+      }
     },
     {
       "name": "floating-label-autocomplete",
@@ -323,7 +391,12 @@
           "type": "registry:file",
           "target": "src/utils/portalContainer.ts"
         }
-      ]
+      ],
+      "meta": {
+        "exports": [
+          "FloatingLabelAutocomplete"
+        ]
+      }
     },
     {
       "name": "floating-label-autocomplete-infinite",
@@ -382,7 +455,12 @@
           "type": "registry:file",
           "target": "src/utils/portalContainer.ts"
         }
-      ]
+      ],
+      "meta": {
+        "exports": [
+          "FloatingLabelAutocompleteInfinite"
+        ]
+      }
     },
     {
       "name": "floating-label-calendar",
@@ -444,7 +522,12 @@
           "type": "registry:file",
           "target": "src/utils/portalContainer.ts"
         }
-      ]
+      ],
+      "meta": {
+        "exports": [
+          "FloatingLabelCalendar"
+        ]
+      }
     },
     {
       "name": "floating-label-datetime",
@@ -502,7 +585,14 @@
           "type": "registry:file",
           "target": "src/utils/portalContainer.ts"
         }
-      ]
+      ],
+      "meta": {
+        "exports": [
+          "CarrosselTempo",
+          "DATETIME_FORMAT",
+          "FloatingLabelDateTimePicker"
+        ]
+      }
     },
     {
       "name": "floating-label-date-range-calendar",
@@ -555,7 +645,12 @@
           "type": "registry:file",
           "target": "src/utils/portalContainer.ts"
         }
-      ]
+      ],
+      "meta": {
+        "exports": [
+          "FloatingLabelDateRangeCalendar"
+        ]
+      }
     },
     {
       "name": "floating-label-fieldset",
@@ -590,7 +685,12 @@
           "type": "registry:file",
           "target": "src/utils/portalContainer.ts"
         }
-      ]
+      ],
+      "meta": {
+        "exports": [
+          "FloatingLabelFieldset"
+        ]
+      }
     },
     {
       "name": "floating-label-file-dropzone",
@@ -630,7 +730,14 @@
           "type": "registry:file",
           "target": "src/utils/portalContainer.ts"
         }
-      ]
+      ],
+      "meta": {
+        "exports": [
+          "FloatingLabelFileDropzone",
+          "fileMatchesAccept",
+          "formatFileSize"
+        ]
+      }
     },
     {
       "name": "floating-label-input",
@@ -674,7 +781,14 @@
           "type": "registry:file",
           "target": "src/utils/portalContainer.ts"
         }
-      ]
+      ],
+      "meta": {
+        "exports": [
+          "FloatingInput",
+          "FloatingLabel",
+          "FloatingLabelInput"
+        ]
+      }
     },
     {
       "name": "floating-label-input-prefixed",
@@ -729,7 +843,12 @@
           "type": "registry:file",
           "target": "src/utils/portalContainer.ts"
         }
-      ]
+      ],
+      "meta": {
+        "exports": [
+          "FloatingLabelInputPrefixed"
+        ]
+      }
     },
     {
       "name": "floating-label-month-range-calendar",
@@ -785,7 +904,12 @@
           "type": "registry:file",
           "target": "src/utils/portalContainer.ts"
         }
-      ]
+      ],
+      "meta": {
+        "exports": [
+          "FloatingLabelMonthRangeCalendar"
+        ]
+      }
     },
     {
       "name": "floating-label-quadrimestre",
@@ -832,7 +956,12 @@
           "type": "registry:file",
           "target": "src/utils/portalContainer.ts"
         }
-      ]
+      ],
+      "meta": {
+        "exports": [
+          "FloatingLabelQuadrimestre"
+        ]
+      }
     },
     {
       "name": "floating-label-multi-select",
@@ -885,7 +1014,12 @@
           "type": "registry:file",
           "target": "src/utils/portalContainer.ts"
         }
-      ]
+      ],
+      "meta": {
+        "exports": [
+          "FloatingLabelMultiSelect"
+        ]
+      }
     },
     {
       "name": "floating-label-multi-select-infinite",
@@ -942,7 +1076,12 @@
           "type": "registry:file",
           "target": "src/utils/portalContainer.ts"
         }
-      ]
+      ],
+      "meta": {
+        "exports": [
+          "FloatingLabelMultiSelectInfinite"
+        ]
+      }
     },
     {
       "name": "floating-label-text-area",
@@ -982,7 +1121,12 @@
           "type": "registry:file",
           "target": "src/utils/portalContainer.ts"
         }
-      ]
+      ],
+      "meta": {
+        "exports": [
+          "FloatingLabelTextarea"
+        ]
+      }
     },
     {
       "name": "floating-label-time",
@@ -1049,7 +1193,12 @@
           "type": "registry:file",
           "target": "src/utils/portalContainer.ts"
         }
-      ]
+      ],
+      "meta": {
+        "exports": [
+          "FloatingLabelTimePicker"
+        ]
+      }
     },
     {
       "name": "st-table",
@@ -1138,7 +1287,21 @@
           "path": "src/components/tables/st-table/useTableViewport.ts",
           "type": "registry:component"
         }
-      ]
+      ],
+      "meta": {
+        "exports": [
+          "StTable",
+          "createStColumnHelper",
+          "filterFn_includesText",
+          "getPageItems",
+          "normalizeStTableText",
+          "stTableFeatures",
+          "useStCellContext",
+          "useStHeaderContext",
+          "useStTable",
+          "useStTableContext"
+        ]
+      }
     },
     {
       "name": "st-bar-chart",
@@ -1182,7 +1345,12 @@
           "type": "registry:file",
           "target": "src/utils/colorInterpolation.ts"
         }
-      ]
+      ],
+      "meta": {
+        "exports": [
+          "StBarChart"
+        ]
+      }
     },
     {
       "name": "st-line-chart",
@@ -1221,7 +1389,12 @@
           "type": "registry:file",
           "target": "src/utils/chartTooltip.ts"
         }
-      ]
+      ],
+      "meta": {
+        "exports": [
+          "StLineChart"
+        ]
+      }
     },
     {
       "name": "st-donut-chart",
@@ -1260,7 +1433,12 @@
           "type": "registry:file",
           "target": "src/utils/colorInterpolation.ts"
         }
-      ]
+      ],
+      "meta": {
+        "exports": [
+          "StDonutChart"
+        ]
+      }
     },
     {
       "name": "st-pyramid-chart",
@@ -1294,7 +1472,12 @@
           "path": "src/hooks/use-html-dark-mode.ts",
           "type": "registry:hook"
         }
-      ]
+      ],
+      "meta": {
+        "exports": [
+          "StPyramidChart"
+        ]
+      }
     },
     {
       "name": "st-chart-frame",
@@ -1314,7 +1497,12 @@
           "path": "src/components/charts/st-chart-frame.tsx",
           "type": "registry:component"
         }
-      ]
+      ],
+      "meta": {
+        "exports": [
+          "StChartFrame"
+        ]
+      }
     },
     {
       "name": "st-lazy-icon-renderer",
@@ -1330,7 +1518,12 @@
           "path": "src/components/st-lazy-icon-renderer.tsx",
           "type": "registry:component"
         }
-      ]
+      ],
+      "meta": {
+        "exports": [
+          "StLazyIconRenderer"
+        ]
+      }
     },
     {
       "name": "st-nav-group",
@@ -1373,7 +1566,12 @@
           "path": "src/hooks/use-mobile.ts",
           "type": "registry:hook"
         }
-      ]
+      ],
+      "meta": {
+        "exports": [
+          "StNavGroup"
+        ]
+      }
     },
     {
       "name": "st-sidebar",
@@ -1420,7 +1618,81 @@
           "path": "src/hooks/use-mobile.ts",
           "type": "registry:hook"
         }
-      ]
+      ],
+      "meta": {
+        "exports": [
+          "StSidebar"
+        ]
+      }
+    },
+    {
+      "name": "st-page-layout",
+      "type": "registry:component",
+      "title": "st-page-layout",
+      "dependencies": [
+        "cn"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "src/layouts/st-page-layout.tsx",
+          "type": "registry:file",
+          "target": "src/layouts/st-page-layout.tsx"
+        }
+      ],
+      "meta": {
+        "exports": [
+          "StPageLayout"
+        ]
+      }
+    },
+    {
+      "name": "st-page-skeleton",
+      "type": "registry:component",
+      "title": "st-page-skeleton",
+      "dependencies": [
+        "cn",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "card",
+        "dialog",
+        "skeleton",
+        "spinner"
+      ],
+      "files": [
+        {
+          "path": "src/components/st-card.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/st-chart-skeleton.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/st-indicator-card.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/st-title-skeleton.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/layouts/st-page-layout.tsx",
+          "type": "registry:file",
+          "target": "src/layouts/st-page-layout.tsx"
+        },
+        {
+          "path": "src/layouts/st-page-skeleton.tsx",
+          "type": "registry:file",
+          "target": "src/layouts/st-page-skeleton.tsx"
+        }
+      ],
+      "meta": {
+        "exports": [
+          "StPageSkeleton"
+        ]
+      }
     }
   ]
 }

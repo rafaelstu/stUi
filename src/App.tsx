@@ -15,6 +15,7 @@ import type { StNavGroupData } from "@/components/st-nav-group";
 import { SidebarInset, SidebarProvider, SidebarTrigger } from "@/components/ui/sidebar";
 import { cn } from "@/lib/utils";
 import { demos } from "./demos/registry";
+import { InstallCommands } from "./demos/_shared/install-commands";
 import { normalizeText, searchDemos, type DemoSearchResult } from "./demos/search";
 import {
   DEMO_CATEGORIES,
@@ -272,6 +273,7 @@ function DemoPage({ demo, sectionId }: { demo: DemoDefinition; sectionId: string
         </div>
         <h1 className="text-2xl font-bold tracking-tight wrap-anywhere">{demo.title}</h1>
         <p className="max-w-3xl text-muted-foreground">{demo.description}</p>
+        <InstallCommands components={demo.components} />
         {demo.sections.length > 1 ? (
           <nav aria-label="Nesta página" className="mt-2">
             <ul className="flex flex-wrap gap-2">

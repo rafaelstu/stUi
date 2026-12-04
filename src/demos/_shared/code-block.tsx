@@ -25,12 +25,13 @@ function getHighlighter() {
 }
 
 /** Código com realce de sintaxe (tema claro/escuro) e botão de copiar. */
-export function CodeBlock({ code }: { code: string }) {
+export function CodeBlock({ code, highlight = true }: { code: string; highlight?: boolean }) {
   const dark = useHtmlDarkMode();
   const [html, setHtml] = useState<string>();
   const [copied, setCopied] = useState(false);
 
   useEffect(() => {
+    if (!highlight) return;
     let cancelled = false;
     getHighlighter()
       .then((hl) => !cancelled && setHtml(hl(code, dark)))
@@ -38,7 +39,7 @@ export function CodeBlock({ code }: { code: string }) {
     return () => {
       cancelled = true;
     };
-  }, [code, dark]);
+  }, [code, dark, highlight]);
 
   useEffect(() => {
     if (!copied) return;
