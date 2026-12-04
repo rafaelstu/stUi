@@ -13,7 +13,7 @@ Biblioteca de componentes React acessíveis, construída com TypeScript, [Base U
 Os componentes são distribuídos como [registry do shadcn](https://ui.shadcn.com/docs/registry): o código é copiado para o seu projeto e usa os componentes `ui/` do seu shadcn. Requer um projeto com shadcn configurado (React 19, Tailwind CSS 4, alias `@/*` → `src/*`).
 
 ```bash
-npx shadcn add https://<site-das-demos>/r/st-table.json
+npx shadcn add https://rafaelstu.github.io/stUi/r/st-table.json
 ```
 
 O CLI instala as dependências npm e os componentes shadcn que faltarem. A lista de itens está em `registry.json`.
