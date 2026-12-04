@@ -18,6 +18,8 @@ npx shadcn add https://rafaelstu.github.io/stUi/r/st-table.json
 
 O CLI instala as dependências npm e os componentes shadcn que faltarem. A lista de itens está em `registry.json`.
 
+Demos: https://rafaelstu.github.io/stUi/ · Storybook: https://rafaelstu.github.io/stUi/storybook/
+
 O tema usa variáveis CSS no padrão shadcn/ui (`--primary`, `--background`, `--chart-1`…). O modo escuro é ativado pela classe `dark` no `<html>`. Veja `src/index.css`.
 
 ## Acessibilidade

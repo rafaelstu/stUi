@@ -32,6 +32,8 @@ jobs:
       - run: npm test
       # Site de projeto fica em /<repo>/, não na raiz do domínio.
       - run: npm run build -- --base=/${{ github.event.repository.name }}/
+      # Depois do site: o vite build limpa dist/.
+      - run: npx storybook build -o dist/storybook --quiet
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
