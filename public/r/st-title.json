@@ -1,0 +1,17 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "st-title",
+  "title": "st-title",
+  "dependencies": [
+    "cn"
+  ],
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "src/components/st-title.tsx",
+      "content": "import type { ReactNode } from \"react\";\nimport { cn } from \"cn\";\n\nexport interface StTitleProps {\n  title: ReactNode;\n  description?: ReactNode;\n  metadata?: ReactNode;\n  /**\n   * Ícone decorativo à esquerda (oculto em telas pequenas e para leitores de\n   * tela — o título já transmite o significado).\n   */\n  icon?: ReactNode;\n  actions?: ReactNode;\n  className?: string;\n  /** Nível do heading do título (`h1`…`h6`). Padrão = 1. */\n  headingLevel?: 1 | 2 | 3 | 4 | 5 | 6;\n  /** `id` do heading (útil para `aria-labelledby` de uma região/página). */\n  titleId?: string;\n}\n\nexport const StTitle = ({\n  title,\n  description,\n  metadata,\n  icon,\n  actions,\n  className,\n  headingLevel = 1,\n  titleId,\n}: StTitleProps) => {\n  const Heading = `h${headingLevel}` as const;\n\n  return (\n    <header data-slot=\"st-title\" className={className}>\n      <div className=\"flex flex-col gap-3 sm:flex-row sm:items-center\">\n        <div className=\"flex min-w-0 flex-1 items-center\">\n          {icon ? (\n            <div\n              data-slot=\"st-title-icon\"\n              className=\"hidden shrink-0 sm:block\"\n              aria-hidden=\"true\"\n            >\n              {icon}\n            </div>\n          ) : null}\n          <div className={cn(\"flex min-w-0 flex-1 flex-col\", icon && \"sm:ml-4\")}>\n            <Heading\n              id={titleId}\n              className=\"text-lg leading-tight font-bold break-words text-primary sm:text-xl\"\n            >\n              {title}\n            </Heading>\n            {description ? (\n              <p className=\"text-xs tracking-wide break-words italic sm:text-sm\">\n                {description}\n              </p>\n            ) : null}\n\n            {metadata ? (\n              <div className=\"min-w-0 text-xs font-normal break-words italic\">\n                {metadata}\n              </div>\n            ) : null}\n          </div>\n        </div>\n\n        {actions ? (\n          <div className=\"flex shrink-0 flex-wrap items-center gap-2 sm:ml-auto sm:justify-end sm:pl-4\">\n            {actions}\n          </div>\n        ) : null}\n      </div>\n    </header>\n  );\n};\n",
+      "type": "registry:component"
+    }
+  ],
+  "type": "registry:component"
+}

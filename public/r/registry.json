@@ -1,0 +1,1426 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "stui",
+  "homepage": "https://example.com",
+  "items": [
+    {
+      "name": "st-title",
+      "type": "registry:component",
+      "title": "st-title",
+      "dependencies": [
+        "cn"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "src/components/st-title.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "st-title-skeleton",
+      "type": "registry:component",
+      "title": "st-title-skeleton",
+      "dependencies": [
+        "cn"
+      ],
+      "registryDependencies": [
+        "skeleton"
+      ],
+      "files": [
+        {
+          "path": "src/components/st-title-skeleton.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "st-card",
+      "type": "registry:component",
+      "title": "st-card",
+      "dependencies": [
+        "cn"
+      ],
+      "registryDependencies": [
+        "card",
+        "spinner"
+      ],
+      "files": [
+        {
+          "path": "src/components/st-card.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "st-bar-list-card",
+      "type": "registry:component",
+      "title": "st-bar-list-card",
+      "dependencies": [
+        "cn"
+      ],
+      "registryDependencies": [
+        "card"
+      ],
+      "files": [
+        {
+          "path": "src/components/st-bar-list-card.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/hooks/use-is-scrollable.ts",
+          "type": "registry:hook"
+        }
+      ]
+    },
+    {
+      "name": "st-metric-bar-list",
+      "type": "registry:component",
+      "title": "st-metric-bar-list",
+      "dependencies": [
+        "cn"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "src/components/st-metric-bar-list.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/hooks/use-is-scrollable.ts",
+          "type": "registry:hook"
+        }
+      ]
+    },
+    {
+      "name": "st-indicator-card",
+      "type": "registry:component",
+      "title": "st-indicator-card",
+      "dependencies": [
+        "cn",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "card",
+        "dialog",
+        "skeleton",
+        "spinner"
+      ],
+      "files": [
+        {
+          "path": "src/components/st-card.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/st-indicator-card.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "st-event-calendar",
+      "type": "registry:component",
+      "title": "st-event-calendar",
+      "dependencies": [
+        "cn",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "button",
+        "popover",
+        "skeleton"
+      ],
+      "files": [
+        {
+          "path": "src/components/inputs/date-picker-utils.ts",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/inputs/month-year-picker.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/st-event-calendar.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/utils/clampMonth.ts",
+          "type": "registry:file",
+          "target": "src/utils/clampMonth.ts"
+        },
+        {
+          "path": "src/utils/eventCalendarMonth.ts",
+          "type": "registry:file",
+          "target": "src/utils/eventCalendarMonth.ts"
+        },
+        {
+          "path": "src/utils/portalContainer.ts",
+          "type": "registry:file",
+          "target": "src/utils/portalContainer.ts"
+        }
+      ]
+    },
+    {
+      "name": "st-kanban",
+      "type": "registry:component",
+      "title": "st-kanban",
+      "dependencies": [
+        "@dnd-kit/core",
+        "@dnd-kit/sortable",
+        "@dnd-kit/utilities",
+        "cn",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "avatar",
+        "skeleton"
+      ],
+      "files": [
+        {
+          "path": "src/components/st-kanban.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/utils/kanbanBoard.ts",
+          "type": "registry:file",
+          "target": "src/utils/kanbanBoard.ts"
+        }
+      ]
+    },
+    {
+      "name": "st-chart-skeleton",
+      "type": "registry:component",
+      "title": "st-chart-skeleton",
+      "dependencies": [
+        "cn"
+      ],
+      "registryDependencies": [
+        "card",
+        "skeleton"
+      ],
+      "files": [
+        {
+          "path": "src/components/st-chart-skeleton.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "loader-squares",
+      "type": "registry:component",
+      "title": "loader-squares",
+      "dependencies": [
+        "cn"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "src/components/loaders/loader-squares/loader-squares.css",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/loaders/loader-squares/loader-squares.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "loader-boxes",
+      "type": "registry:component",
+      "title": "loader-boxes",
+      "dependencies": [
+        "cn"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "src/components/loaders/loader-boxes/loader-boxes.css",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/loaders/loader-boxes/loader-boxes.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "floating-field",
+      "type": "registry:component",
+      "title": "floating-field",
+      "dependencies": [
+        "cn"
+      ],
+      "registryDependencies": [
+        "label"
+      ],
+      "files": [
+        {
+          "path": "src/components/inputs/floating-field.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/inputs/required-label.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/utils/focusHelper.ts",
+          "type": "registry:file",
+          "target": "src/utils/focusHelper.ts"
+        },
+        {
+          "path": "src/utils/portalContainer.ts",
+          "type": "registry:file",
+          "target": "src/utils/portalContainer.ts"
+        }
+      ]
+    },
+    {
+      "name": "floating-label-autocomplete",
+      "type": "registry:component",
+      "title": "floating-label-autocomplete",
+      "dependencies": [
+        "@base-ui/react",
+        "@tanstack/react-virtual",
+        "cn",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "label"
+      ],
+      "files": [
+        {
+          "path": "src/components/inputs/autocomplete-shared.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/inputs/floating-field.styles.ts",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/inputs/floating-field.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/inputs/floating-label-autocomplete.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/inputs/required-label.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/hooks/useRenderSync.ts",
+          "type": "registry:hook"
+        },
+        {
+          "path": "src/utils/focusHelper.ts",
+          "type": "registry:file",
+          "target": "src/utils/focusHelper.ts"
+        },
+        {
+          "path": "src/utils/portalContainer.ts",
+          "type": "registry:file",
+          "target": "src/utils/portalContainer.ts"
+        }
+      ]
+    },
+    {
+      "name": "floating-label-autocomplete-infinite",
+      "type": "registry:component",
+      "title": "floating-label-autocomplete-infinite",
+      "dependencies": [
+        "@base-ui/react",
+        "@tanstack/react-virtual",
+        "cn",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "label"
+      ],
+      "files": [
+        {
+          "path": "src/components/inputs/autocomplete-shared.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/inputs/floating-field.styles.ts",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/inputs/floating-field.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/inputs/floating-label-autocomplete-infinite.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/inputs/floating-label-autocomplete.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/inputs/required-label.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/hooks/useRenderSync.ts",
+          "type": "registry:hook"
+        },
+        {
+          "path": "src/utils/focusHelper.ts",
+          "type": "registry:file",
+          "target": "src/utils/focusHelper.ts"
+        },
+        {
+          "path": "src/utils/normalizer.ts",
+          "type": "registry:file",
+          "target": "src/utils/normalizer.ts"
+        },
+        {
+          "path": "src/utils/portalContainer.ts",
+          "type": "registry:file",
+          "target": "src/utils/portalContainer.ts"
+        }
+      ]
+    },
+    {
+      "name": "floating-label-calendar",
+      "type": "registry:component",
+      "title": "floating-label-calendar",
+      "dependencies": [
+        "cn",
+        "lucide-react",
+        "react-day-picker"
+      ],
+      "registryDependencies": [
+        "button",
+        "calendar",
+        "input",
+        "label",
+        "popover"
+      ],
+      "files": [
+        {
+          "path": "src/components/inputs/date-picker-shared.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/inputs/date-picker-utils.ts",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/inputs/floating-field.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/inputs/floating-label-calendar.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/inputs/month-year-picker.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/inputs/required-label.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/hooks/useRenderSync.ts",
+          "type": "registry:hook"
+        },
+        {
+          "path": "src/utils/clampMonth.ts",
+          "type": "registry:file",
+          "target": "src/utils/clampMonth.ts"
+        },
+        {
+          "path": "src/utils/focusHelper.ts",
+          "type": "registry:file",
+          "target": "src/utils/focusHelper.ts"
+        },
+        {
+          "path": "src/utils/portalContainer.ts",
+          "type": "registry:file",
+          "target": "src/utils/portalContainer.ts"
+        }
+      ]
+    },
+    {
+      "name": "floating-label-datetime",
+      "type": "registry:component",
+      "title": "floating-label-datetime",
+      "dependencies": [
+        "cn",
+        "date-fns",
+        "lucide-react",
+        "react-day-picker"
+      ],
+      "registryDependencies": [
+        "button",
+        "calendar",
+        "input",
+        "label",
+        "popover"
+      ],
+      "files": [
+        {
+          "path": "src/components/inputs/date-picker-shared.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/inputs/date-picker-utils.ts",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/inputs/floating-field.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/inputs/floating-label-datetime.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/inputs/required-label.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/inputs/time-carousel.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/hooks/useRenderSync.ts",
+          "type": "registry:hook"
+        },
+        {
+          "path": "src/utils/focusHelper.ts",
+          "type": "registry:file",
+          "target": "src/utils/focusHelper.ts"
+        },
+        {
+          "path": "src/utils/portalContainer.ts",
+          "type": "registry:file",
+          "target": "src/utils/portalContainer.ts"
+        }
+      ]
+    },
+    {
+      "name": "floating-label-date-range-calendar",
+      "type": "registry:component",
+      "title": "floating-label-date-range-calendar",
+      "dependencies": [
+        "cn",
+        "lucide-react",
+        "react-day-picker"
+      ],
+      "registryDependencies": [
+        "button",
+        "calendar",
+        "input",
+        "label",
+        "popover"
+      ],
+      "files": [
+        {
+          "path": "src/components/inputs/date-picker-shared.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/inputs/date-picker-utils.ts",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/inputs/floating-field.styles.ts",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/inputs/floating-field.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/inputs/floating-label-date-range-calendar.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/inputs/required-label.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/utils/focusHelper.ts",
+          "type": "registry:file",
+          "target": "src/utils/focusHelper.ts"
+        },
+        {
+          "path": "src/utils/portalContainer.ts",
+          "type": "registry:file",
+          "target": "src/utils/portalContainer.ts"
+        }
+      ]
+    },
+    {
+      "name": "floating-label-fieldset",
+      "type": "registry:component",
+      "title": "floating-label-fieldset",
+      "dependencies": [
+        "cn"
+      ],
+      "registryDependencies": [
+        "label"
+      ],
+      "files": [
+        {
+          "path": "src/components/inputs/floating-field.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/inputs/floating-label-fieldset.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/inputs/required-label.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/utils/focusHelper.ts",
+          "type": "registry:file",
+          "target": "src/utils/focusHelper.ts"
+        },
+        {
+          "path": "src/utils/portalContainer.ts",
+          "type": "registry:file",
+          "target": "src/utils/portalContainer.ts"
+        }
+      ]
+    },
+    {
+      "name": "floating-label-file-dropzone",
+      "type": "registry:component",
+      "title": "floating-label-file-dropzone",
+      "dependencies": [
+        "cn",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "label"
+      ],
+      "files": [
+        {
+          "path": "src/components/inputs/floating-field.styles.ts",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/inputs/floating-field.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/inputs/floating-label-file-dropzone.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/inputs/required-label.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/utils/focusHelper.ts",
+          "type": "registry:file",
+          "target": "src/utils/focusHelper.ts"
+        },
+        {
+          "path": "src/utils/portalContainer.ts",
+          "type": "registry:file",
+          "target": "src/utils/portalContainer.ts"
+        }
+      ]
+    },
+    {
+      "name": "floating-label-input",
+      "type": "registry:component",
+      "title": "floating-label-input",
+      "dependencies": [
+        "cn"
+      ],
+      "registryDependencies": [
+        "input",
+        "label"
+      ],
+      "files": [
+        {
+          "path": "src/components/inputs/floating-field.styles.ts",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/inputs/floating-field.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/inputs/floating-label-input.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/inputs/required-label.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/hooks/useRenderSync.ts",
+          "type": "registry:hook"
+        },
+        {
+          "path": "src/utils/focusHelper.ts",
+          "type": "registry:file",
+          "target": "src/utils/focusHelper.ts"
+        },
+        {
+          "path": "src/utils/portalContainer.ts",
+          "type": "registry:file",
+          "target": "src/utils/portalContainer.ts"
+        }
+      ]
+    },
+    {
+      "name": "floating-label-input-prefixed",
+      "type": "registry:component",
+      "title": "floating-label-input-prefixed",
+      "dependencies": [
+        "@base-ui/react",
+        "@tanstack/react-virtual",
+        "cn",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "input",
+        "label"
+      ],
+      "files": [
+        {
+          "path": "src/components/inputs/autocomplete-shared.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/inputs/floating-field.styles.ts",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/inputs/floating-field.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/inputs/floating-label-input-prefixed.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/inputs/floating-label-input.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/inputs/required-label.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/hooks/useRenderSync.ts",
+          "type": "registry:hook"
+        },
+        {
+          "path": "src/utils/focusHelper.ts",
+          "type": "registry:file",
+          "target": "src/utils/focusHelper.ts"
+        },
+        {
+          "path": "src/utils/portalContainer.ts",
+          "type": "registry:file",
+          "target": "src/utils/portalContainer.ts"
+        }
+      ]
+    },
+    {
+      "name": "floating-label-month-range-calendar",
+      "type": "registry:component",
+      "title": "floating-label-month-range-calendar",
+      "dependencies": [
+        "cn",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "button",
+        "input",
+        "label",
+        "popover"
+      ],
+      "files": [
+        {
+          "path": "src/components/inputs/date-picker-shared.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/inputs/date-picker-utils.ts",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/inputs/floating-field.styles.ts",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/inputs/floating-field.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/inputs/floating-label-month-range-calendar.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/inputs/required-label.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/utils/focusHelper.ts",
+          "type": "registry:file",
+          "target": "src/utils/focusHelper.ts"
+        },
+        {
+          "path": "src/utils/monthRangeSelection.ts",
+          "type": "registry:file",
+          "target": "src/utils/monthRangeSelection.ts"
+        },
+        {
+          "path": "src/utils/portalContainer.ts",
+          "type": "registry:file",
+          "target": "src/utils/portalContainer.ts"
+        }
+      ]
+    },
+    {
+      "name": "floating-label-quadrimestre",
+      "type": "registry:component",
+      "title": "floating-label-quadrimestre",
+      "dependencies": [
+        "cn",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "button",
+        "input",
+        "label",
+        "popover"
+      ],
+      "files": [
+        {
+          "path": "src/components/inputs/date-picker-shared.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/inputs/date-picker-utils.ts",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/inputs/floating-field.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/inputs/floating-label-quadrimestre.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/inputs/required-label.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/utils/focusHelper.ts",
+          "type": "registry:file",
+          "target": "src/utils/focusHelper.ts"
+        },
+        {
+          "path": "src/utils/portalContainer.ts",
+          "type": "registry:file",
+          "target": "src/utils/portalContainer.ts"
+        }
+      ]
+    },
+    {
+      "name": "floating-label-multi-select",
+      "type": "registry:component",
+      "title": "floating-label-multi-select",
+      "dependencies": [
+        "@base-ui/react",
+        "@tanstack/react-virtual",
+        "cn",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "badge",
+        "button",
+        "label"
+      ],
+      "files": [
+        {
+          "path": "src/components/inputs/autocomplete-shared.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/inputs/floating-field.styles.ts",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/inputs/floating-field.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/inputs/floating-label-multi-select.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/inputs/required-label.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/utils/focusHelper.ts",
+          "type": "registry:file",
+          "target": "src/utils/focusHelper.ts"
+        },
+        {
+          "path": "src/utils/normalizer.ts",
+          "type": "registry:file",
+          "target": "src/utils/normalizer.ts"
+        },
+        {
+          "path": "src/utils/portalContainer.ts",
+          "type": "registry:file",
+          "target": "src/utils/portalContainer.ts"
+        }
+      ]
+    },
+    {
+      "name": "floating-label-multi-select-infinite",
+      "type": "registry:component",
+      "title": "floating-label-multi-select-infinite",
+      "dependencies": [
+        "@base-ui/react",
+        "@tanstack/react-virtual",
+        "cn",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "badge",
+        "button",
+        "label"
+      ],
+      "files": [
+        {
+          "path": "src/components/inputs/autocomplete-shared.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/inputs/floating-field.styles.ts",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/inputs/floating-field.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/inputs/floating-label-multi-select-infinite.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/inputs/floating-label-multi-select.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/inputs/required-label.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/utils/focusHelper.ts",
+          "type": "registry:file",
+          "target": "src/utils/focusHelper.ts"
+        },
+        {
+          "path": "src/utils/normalizer.ts",
+          "type": "registry:file",
+          "target": "src/utils/normalizer.ts"
+        },
+        {
+          "path": "src/utils/portalContainer.ts",
+          "type": "registry:file",
+          "target": "src/utils/portalContainer.ts"
+        }
+      ]
+    },
+    {
+      "name": "floating-label-text-area",
+      "type": "registry:component",
+      "title": "floating-label-text-area",
+      "dependencies": [
+        "cn"
+      ],
+      "registryDependencies": [
+        "label",
+        "textarea"
+      ],
+      "files": [
+        {
+          "path": "src/components/inputs/floating-field.styles.ts",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/inputs/floating-field.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/inputs/floating-label-text-area.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/inputs/required-label.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/utils/focusHelper.ts",
+          "type": "registry:file",
+          "target": "src/utils/focusHelper.ts"
+        },
+        {
+          "path": "src/utils/portalContainer.ts",
+          "type": "registry:file",
+          "target": "src/utils/portalContainer.ts"
+        }
+      ]
+    },
+    {
+      "name": "floating-label-time",
+      "type": "registry:component",
+      "title": "floating-label-time",
+      "dependencies": [
+        "cn",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "button",
+        "input",
+        "label",
+        "popover"
+      ],
+      "files": [
+        {
+          "path": "src/components/inputs/date-picker-shared.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/inputs/date-picker-utils.ts",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/inputs/floating-field.styles.ts",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/inputs/floating-field.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/inputs/floating-label-time.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/inputs/required-label.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/inputs/time-carousel.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/inputs/time-clock.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/inputs/time-utils.ts",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/hooks/useRenderSync.ts",
+          "type": "registry:hook"
+        },
+        {
+          "path": "src/utils/focusHelper.ts",
+          "type": "registry:file",
+          "target": "src/utils/focusHelper.ts"
+        },
+        {
+          "path": "src/utils/portalContainer.ts",
+          "type": "registry:file",
+          "target": "src/utils/portalContainer.ts"
+        }
+      ]
+    },
+    {
+      "name": "st-table",
+      "type": "registry:component",
+      "title": "st-table",
+      "dependencies": [
+        "@base-ui/react",
+        "@dnd-kit/core",
+        "@dnd-kit/modifiers",
+        "@dnd-kit/sortable",
+        "@dnd-kit/utilities",
+        "@tanstack/react-table",
+        "@tanstack/react-virtual",
+        "cn",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "button",
+        "input",
+        "popover",
+        "spinner",
+        "table"
+      ],
+      "files": [
+        {
+          "path": "src/components/loaders/loader-squares/index.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/loaders/loader-squares/loader-squares.css",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/loaders/loader-squares/loader-squares.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/tables/st-table/index.ts",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/tables/st-table/st-table-actions.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/tables/st-table/st-table-features.ts",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/tables/st-table/st-table-header.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/tables/st-table/st-table-menu.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/tables/st-table/st-table-row.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/tables/st-table/st-table-toolbar.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/tables/st-table/st-table-types.ts",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/tables/st-table/st-table-utils.ts",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/tables/st-table/st-table.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/tables/st-table/useStTable.ts",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/tables/st-table/useTablePagination.ts",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/tables/st-table/useTableViewport.ts",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "st-bar-chart",
+      "type": "registry:component",
+      "title": "st-bar-chart",
+      "dependencies": [
+        "cn",
+        "deepmerge",
+        "echarts",
+        "echarts-for-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "src/components/charts/chart-a11y.ts",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/charts/st-bar-chart-options.ts",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/charts/st-bar-chart.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/charts/st-chart-frame.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/hooks/use-html-dark-mode.ts",
+          "type": "registry:hook"
+        },
+        {
+          "path": "src/utils/chartTooltip.ts",
+          "type": "registry:file",
+          "target": "src/utils/chartTooltip.ts"
+        },
+        {
+          "path": "src/utils/colorInterpolation.ts",
+          "type": "registry:file",
+          "target": "src/utils/colorInterpolation.ts"
+        }
+      ]
+    },
+    {
+      "name": "st-line-chart",
+      "type": "registry:component",
+      "title": "st-line-chart",
+      "dependencies": [
+        "cn",
+        "deepmerge",
+        "echarts",
+        "echarts-for-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "src/components/charts/chart-a11y.ts",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/charts/st-chart-frame.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/charts/st-line-chart-options.ts",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/charts/st-line-chart.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/hooks/use-html-dark-mode.ts",
+          "type": "registry:hook"
+        },
+        {
+          "path": "src/utils/chartTooltip.ts",
+          "type": "registry:file",
+          "target": "src/utils/chartTooltip.ts"
+        }
+      ]
+    },
+    {
+      "name": "st-donut-chart",
+      "type": "registry:component",
+      "title": "st-donut-chart",
+      "dependencies": [
+        "cn",
+        "deepmerge",
+        "echarts",
+        "echarts-for-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "src/components/charts/chart-a11y.ts",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/charts/st-chart-frame.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/charts/st-donut-chart-options.ts",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/charts/st-donut-chart.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/hooks/use-html-dark-mode.ts",
+          "type": "registry:hook"
+        },
+        {
+          "path": "src/utils/colorInterpolation.ts",
+          "type": "registry:file",
+          "target": "src/utils/colorInterpolation.ts"
+        }
+      ]
+    },
+    {
+      "name": "st-pyramid-chart",
+      "type": "registry:component",
+      "title": "st-pyramid-chart",
+      "dependencies": [
+        "cn",
+        "deepmerge",
+        "echarts",
+        "echarts-for-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "src/components/charts/chart-a11y.ts",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/charts/st-chart-frame.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/charts/st-pyramid-chart-options.ts",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/charts/st-pyramid-chart.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/hooks/use-html-dark-mode.ts",
+          "type": "registry:hook"
+        }
+      ]
+    },
+    {
+      "name": "st-chart-frame",
+      "type": "registry:component",
+      "title": "st-chart-frame",
+      "dependencies": [
+        "cn",
+        "echarts"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "src/components/charts/chart-a11y.ts",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/charts/st-chart-frame.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "st-lazy-icon-renderer",
+      "type": "registry:component",
+      "title": "st-lazy-icon-renderer",
+      "dependencies": [
+        "cn",
+        "lucide-react"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "src/components/st-lazy-icon-renderer.tsx",
+          "type": "registry:component"
+        }
+      ]
+    },
+    {
+      "name": "st-nav-group",
+      "type": "registry:component",
+      "title": "st-nav-group",
+      "dependencies": [
+        "@base-ui/react",
+        "class-variance-authority",
+        "cn",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "button",
+        "collapsible",
+        "input",
+        "popover",
+        "separator",
+        "sheet",
+        "skeleton",
+        "tooltip"
+      ],
+      "files": [
+        {
+          "path": "src/components/st-lazy-icon-renderer.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/st-nav-group.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/st-nav-search.ts",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/ui/sidebar.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "src/hooks/use-mobile.ts",
+          "type": "registry:hook"
+        }
+      ]
+    },
+    {
+      "name": "st-sidebar",
+      "type": "registry:component",
+      "title": "st-sidebar",
+      "dependencies": [
+        "@base-ui/react",
+        "class-variance-authority",
+        "cn",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "button",
+        "collapsible",
+        "input",
+        "popover",
+        "separator",
+        "sheet",
+        "skeleton",
+        "tooltip"
+      ],
+      "files": [
+        {
+          "path": "src/components/st-lazy-icon-renderer.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/st-nav-group.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/st-nav-search.ts",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/st-sidebar.tsx",
+          "type": "registry:component"
+        },
+        {
+          "path": "src/components/ui/sidebar.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "src/hooks/use-mobile.ts",
+          "type": "registry:hook"
+        }
+      ]
+    }
+  ]
+}

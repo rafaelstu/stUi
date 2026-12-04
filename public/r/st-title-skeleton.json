@@ -1,0 +1,19 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "st-title-skeleton",
+  "title": "st-title-skeleton",
+  "dependencies": [
+    "cn"
+  ],
+  "registryDependencies": [
+    "skeleton"
+  ],
+  "files": [
+    {
+      "path": "src/components/st-title-skeleton.tsx",
+      "content": "import { cn } from \"cn\";\nimport { Skeleton } from \"@/components/ui/skeleton\";\n\nexport interface StTitleSkeletonProps {\n  /** Exibe o placeholder do ícone. Padrão = true. */\n  showIcon?: boolean;\n  /** Exibe a linha de descrição. Padrão = true. */\n  showDescription?: boolean;\n  /** Exibe a linha de metadata. Padrão = true. */\n  showMetadata?: boolean;\n  /** Exibe o bloco de ações. Padrão = false. */\n  showActions?: boolean;\n  /** Quantidade de botões no bloco de ações. Padrão = 2. */\n  actionsCount?: number;\n  /** Desliga o `animate-pulse`. Padrão = false (animado). */\n  static?: boolean;\n  className?: string;\n  /** Texto acessível do `role=\"status\"`. */\n  ariaLabel?: string;\n  /**\n   * Remove `role=\"status\"`/rótulo e esconde o skeleton da árvore de\n   * acessibilidade — use quando um container pai já anuncia o carregamento\n   * (ex.: dentro do `StPageSkeleton`). Padrão = false.\n   */\n  decorative?: boolean;\n}\n\n/**\n * Skeleton do `StTitle`: espelha ícone + título + descrição +\n * metadata + ações para evitar layout shift no carregamento.\n */\nexport const StTitleSkeleton = ({\n  showIcon = true,\n  showDescription = true,\n  showMetadata = true,\n  showActions = false,\n  actionsCount = 2,\n  static: isStatic = false,\n  className,\n  ariaLabel = \"Carregando título...\",\n  decorative = false,\n}: StTitleSkeletonProps) => {\n  // O `Skeleton` base já pulsa; `animate-none` (via tailwind-merge) o desliga.\n  const pulse = isStatic ? \"animate-none\" : undefined;\n  const actions = Number.isFinite(actionsCount)\n    ? Math.max(0, Math.floor(actionsCount))\n    : 0;\n\n  return (\n    <div\n      role={decorative ? undefined : \"status\"}\n      aria-label={decorative ? undefined : ariaLabel}\n      aria-busy={decorative ? undefined : true}\n      aria-hidden={decorative || undefined}\n      data-slot=\"st-title-skeleton\"\n      className={cn(\"mb-3\", className)}\n    >\n      {decorative ? null : <span className=\"sr-only\">{ariaLabel}</span>}\n      <div className=\"flex flex-col gap-3 px-2 pt-3 sm:flex-row sm:items-center\">\n        <div className=\"flex min-w-0 flex-1 items-center\">\n          {showIcon ? (\n            <div className=\"hidden shrink-0 sm:block\" aria-hidden=\"true\">\n              <Skeleton className={cn(\"size-10 rounded-xl\", pulse)} />\n            </div>\n          ) : null}\n          <div\n            aria-hidden=\"true\"\n            className=\"min-w-0 flex flex-1 flex-col gap-2 sm:ml-4\"\n          >\n            <Skeleton className={cn(\"h-6 w-56 max-w-full rounded sm:w-72\", pulse)} />\n            {showDescription ? (\n              <Skeleton className={cn(\"h-4 w-72 max-w-full rounded sm:w-96\", pulse)} />\n            ) : null}\n            {showMetadata ? (\n              <span className=\"flex flex-wrap items-center gap-2\">\n                <Skeleton className={cn(\"h-5 w-20 rounded-full\", pulse)} />\n                <Skeleton className={cn(\"h-3 w-44 rounded\", pulse)} />\n              </span>\n            ) : null}\n          </div>\n        </div>\n\n        {showActions ? (\n          <div\n            aria-hidden=\"true\"\n            className=\"flex shrink-0 flex-wrap items-center gap-2 sm:ml-auto sm:justify-end sm:pl-4\"\n          >\n            {Array.from({ length: actions }).map((_, index) => (\n              <Skeleton\n                key={index}\n                className={cn(\"h-8 w-24 rounded-md\", pulse)}\n              />\n            ))}\n          </div>\n        ) : null}\n      </div>\n    </div>\n  );\n};\n",
+      "type": "registry:component"
+    }
+  ],
+  "type": "registry:component"
+}
